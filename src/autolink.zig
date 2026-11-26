@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: LGPL-2.0-or-later
 //! GFM extended autolinks: bare `https://...`, `www....` and e-mail addresses
 //! in text become links. Runs over the text nodes of a finished paragraph.
 //!

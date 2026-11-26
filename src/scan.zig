@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: LGPL-2.0-or-later
 //! Hand-written matchers for the pieces of CommonMark that are regular
 //! expressions in the specification: raw HTML, autolinks.
 //!

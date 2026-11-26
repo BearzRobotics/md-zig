@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: LGPL-2.0-or-later
 //! The syntax tree. Nodes are plain structs linked by pointers and allocated
 //! from the owning `Document`'s arena, so freeing the document frees them all.
 

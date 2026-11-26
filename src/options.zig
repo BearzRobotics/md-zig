@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: LGPL-2.0-or-later
 //! Parser options and the set of Markdown extensions.
 
 /// Extensions beyond CommonMark. All are off by default, which gives plain

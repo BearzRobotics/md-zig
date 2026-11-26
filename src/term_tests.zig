@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: LGPL-2.0-or-later
 //! Tests of the terminal renderer.
 
 const std = @import("std");

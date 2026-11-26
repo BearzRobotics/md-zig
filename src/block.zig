@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: LGPL-2.0-or-later
 //! The block parser: reads lines and builds the tree of blocks (quotes, lists,
 //! code, headings, paragraphs, HTML). It follows the algorithm described in the
 //! CommonMark spec's appendix "A parsing strategy": for each line, match the

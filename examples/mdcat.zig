@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: LGPL-2.0-or-later
 //! A small program that renders a Markdown file in the terminal:
 //!
 //!     zig build && zig-out/bin/mdcat README.md [width]

@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: LGPL-2.0-or-later
 //! md-zig: a Markdown parser and renderer for Zig, built on `std.Io`.
 //!
 //! Dialect: CommonMark 0.31.2 (https://spec.commonmark.org/0.31.2/). Input is

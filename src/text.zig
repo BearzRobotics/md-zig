@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: LGPL-2.0-or-later
 //! Text helpers shared by the block and inline parsers and the renderers:
 //! backslash escapes, character references, URL encoding and link labels.
 

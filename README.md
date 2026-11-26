@@ -122,4 +122,18 @@ and `scripts/extract-gfm-examples.py` regenerate `src/entities.zig`,
 
 ## Layout
 
-See `docs/architecture.md`. Engineering standards: `ai/AGENTS.md`. License: `LICENSE`.
+See `docs/architecture.md`. Engineering standards: `ai/AGENTS.md`.
+
+## License
+
+Copyright (c) 2026 Dakota James Owen Keeler.
+
+md-zig is free software under the GNU Library General Public License, version 2
+or (at your option) any later version (`LGPL-2.0-or-later`). It comes with no
+warranty. See `LICENSE`. Releases made before this change were published
+under the MIT License.
+
+Material from others keeps its own terms: the specification examples in
+`test/fixtures/` (CommonMark and cmark-gfm), the entity table in
+`src/entities.zig` (WHATWG) and the tables in `src/unicode_tables.zig` and
+`src/widths.zig` (Unicode Character Database).

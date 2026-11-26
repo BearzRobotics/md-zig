@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: LGPL-2.0-or-later
 //! Inputs that once took quadratic time. Each is sized so that linear work
 //! takes well under a second, even in a debug build, and quadratic work takes
 //! far longer than the limit.
