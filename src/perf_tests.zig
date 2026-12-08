@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: LGPL-2.0-or-later
+// SPDX-License-Identifier: LGPL-2.1-or-later WITH Simple-Library-Usage-exception
 //! Inputs that once took quadratic time. Each is sized so that linear work
 //! takes well under a second, even in a debug build, and quadratic work takes
 //! far longer than the limit.

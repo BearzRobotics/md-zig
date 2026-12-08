@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: LGPL-2.0-or-later
+// SPDX-License-Identifier: LGPL-2.1-or-later WITH Simple-Library-Usage-exception
 //! Renders a tree as text for a terminal: word-wrapped paragraphs, indented
 //! lists and quotes, aligned tables, and (optionally) ANSI colours.
 //!

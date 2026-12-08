@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: LGPL-2.0-or-later
+// SPDX-License-Identifier: LGPL-2.1-or-later WITH Simple-Library-Usage-exception
 //! The Markdown writer: parse -> write -> parse must give the same HTML, for
 //! every CommonMark and GFM example; plus checks on what is kept verbatim.
 

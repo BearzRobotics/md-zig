@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: LGPL-2.0-or-later
+// SPDX-License-Identifier: LGPL-2.1-or-later WITH Simple-Library-Usage-exception
 //! Renders a tree as HTML, byte for byte like the CommonMark reference
 //! implementation (and cmark-gfm for the extensions), so the specification's
 //! examples can be compared exactly.

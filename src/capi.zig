@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: LGPL-2.0-or-later
+// SPDX-License-Identifier: LGPL-2.1-or-later WITH Simple-Library-Usage-exception
 //! Optional C interface (see include/md.h). EXPERIMENTAL: no stability promise.
 //!
 //! This file only adapts the native API (`md`) to C types. The native API does

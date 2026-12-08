@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: LGPL-2.0-or-later
+// SPDX-License-Identifier: LGPL-2.1-or-later WITH Simple-Library-Usage-exception
 //! The inline parser: turns the raw text of a paragraph or heading into
 //! emphasis, links, code spans and so on. It follows the CommonMark spec's
 //! appendix "A parsing strategy" (delimiter stack for emphasis, bracket stack

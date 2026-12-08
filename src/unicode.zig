@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: LGPL-2.0-or-later
+// SPDX-License-Identifier: LGPL-2.1-or-later WITH Simple-Library-Usage-exception
 //! The Unicode classes CommonMark's emphasis rules need, case folding for link
 //! labels, and UTF-8 helpers. The classes and folds are those of CommonMark
 //! 0.31.2, from tables generated out of the Unicode Character Database

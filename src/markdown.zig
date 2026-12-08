@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: LGPL-2.0-or-later
+// SPDX-License-Identifier: LGPL-2.1-or-later WITH Simple-Library-Usage-exception
 //! Writes a tree back out as CommonMark (plus the extensions the tree was
 //! parsed with), so a document can be read, edited and saved as Markdown.
 //!
